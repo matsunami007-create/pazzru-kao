@@ -67,16 +67,22 @@
     transform-style: preserve-3d;
   }
   .cubeFace{
-    position:absolute; width:220px; height:220px; border:2px solid rgba(15,23,42,.55);
-    background-size: cover; background-position:center; backface-visibility:hidden;
-    box-shadow: inset 0 0 0 1px rgba(255,255,255,.18);
-  }
-  .cubeFace.front  { transform: translateZ(112px); }
-  .cubeFace.back   { transform: rotateY(180deg) translateZ(112px); }
-  .cubeFace.right  { transform: rotateY(90deg) translateZ(112px); }
-  .cubeFace.left   { transform: rotateY(-90deg) translateZ(112px); }
-  .cubeFace.top    { transform: rotateX(90deg) translateZ(112px); }
-  .cubeFace.bottom { transform: rotateX(-90deg) translateZ(112px); }
+  position:absolute;
+  width:220px;
+  height:220px;
+  box-sizing:border-box;
+  border:2px solid rgba(15,23,42,.55);
+  background-size:cover;
+  background-position:center;
+  backface-visibility:hidden;
+}
+
+.cubeFace.top    { transform: rotateX(90deg) translateZ(110px); }
+.cubeFace.bottom { transform: rotateX(-90deg) translateZ(110px); }
+.cubeFace.front  { transform: translateZ(110px); }
+.cubeFace.back   { transform: rotateY(180deg) translateZ(110px); }
+.cubeFace.right  { transform: rotateY(90deg) translateZ(110px); }
+.cubeFace.left   { transform: rotateY(-90deg) translateZ(110px); }
     .cube3dHelp{
     display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; align-items:center;
     font-size:14px; color:#334155;
