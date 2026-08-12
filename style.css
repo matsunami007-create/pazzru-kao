@@ -71,7 +71,7 @@
     background-size: cover; background-position:center; backface-visibility:hidden;
     box-shadow: inset 0 0 0 1px rgba(255,255,255,.18);
   }
-  .cubeFace.front  { transform: translateZ(110px); }
+  .cubeFace.front  { transform: translateZ(114px); }
   .cubeFace.back   { transform: rotateY(180deg) translateZ(110px); }
   .cubeFace.right  { transform: rotateY(90deg) translateZ(110px); }
   .cubeFace.left   { transform: rotateY(-90deg) translateZ(110px); }
