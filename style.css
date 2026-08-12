@@ -74,9 +74,9 @@
   .cubeFace.top{ transform: rotateX(90deg) translateZ(110px); }
   .cubeFace.bottom{ transform: rotateX(-90deg) translateZ(110px); }
   .cubeFace.front{ transform: translateZ(110px); }
-  .cubeFace.back{ transform: rotateY(180deg) translateZ(110px); }
+  .cubeFace.back{ transform: rotateY(90deg) translateZ(110px); }
   .cubeFace.right{ transform: rotateY(90deg) translateZ(110px); }
-  .cubeFace.left{ transform: rotateY(-90deg) translateZ(110px); }
+  .cubeFace.left{ transform: rotateY(90deg) translateZ(110px); }
   .cube3dHelp{
     display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; align-items:center;
     font-size:14px; color:#334155;
